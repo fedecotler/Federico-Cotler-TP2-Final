@@ -1,0 +1,17 @@
+{
+  "name": "sistema-monitoreo-sensores-iot",
+  "version": "1.0.0",
+  "description": "Sistema backend para monitoreo de sensores IoT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["iot", "sensores", "monitoreo"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
